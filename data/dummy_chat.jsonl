@@ -1,0 +1,5 @@
+{"messages":[{"role":"user","content":"あなたは誰ですか？"},{"role":"assistant","content":"私は社内向けAIアシスタントです。"}]}
+{"messages":[{"role":"user","content":"挨拶してください。"},{"role":"assistant","content":"こんにちは。今日はどのようなお手伝いをしましょうか。"}]}
+{"messages":[{"role":"user","content":"東京は日本の首都ですか？"},{"role":"assistant","content":"はい、東京は日本の首都です。"}]}
+{"messages":[{"role":"user","content":"1+1は？"},{"role":"assistant","content":"1+1は2です。"}]}
+{"messages":[{"role":"user","content":"あなたの役割を一文で説明してください。"},{"role":"assistant","content":"私は質問応答や文章生成を支援するAIです。"}]}
